@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hotel Booking Demand EDA
+# Hotel Booking Demand – Exploratory Data Analysis (EDA)
 
-**A modular, reproducible Python Exploratory Data Analysis (EDA) pipeline and interactive Streamlit dashboard for the Hotel Booking Demand dataset (`119,390` rows × `32` columns).**
+**Uncovering Booking Trends, Customer Behavior, and Cancellation Patterns Through Data Analytics.** (`119,390` rows × `32` columns)
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white)
