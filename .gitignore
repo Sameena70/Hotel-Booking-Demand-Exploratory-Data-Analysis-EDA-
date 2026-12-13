@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs
+logs/*.log
+
+# Raw dataset (16+ MB; re-downloadable via documented source)
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Processed data & generated outputs (reproducible via python -m src.main)
+data/processed/*.csv
+outputs/visualizations/*.png
+outputs/visualizations/*.html
+outputs/statistics/*.csv
+outputs/statistics/*.json
+outputs/reports/*.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

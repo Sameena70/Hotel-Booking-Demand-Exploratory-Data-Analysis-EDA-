@@ -1,0 +1,19 @@
+check_name,column,invalid_count,status,details
+negative_lead_time,lead_time,0,PASS,Count of lead_time < 0
+negative_stays_in_weekend_nights,stays_in_weekend_nights,0,PASS,Count of stays_in_weekend_nights < 0
+negative_stays_in_week_nights,stays_in_week_nights,0,PASS,Count of stays_in_week_nights < 0
+negative_adults,adults,0,PASS,Count of adults < 0
+negative_children,children,0,PASS,Count of children < 0
+negative_babies,babies,0,PASS,Count of babies < 0
+negative_previous_cancellations,previous_cancellations,0,PASS,Count of previous_cancellations < 0
+negative_previous_bookings_not_canceled,previous_bookings_not_canceled,0,PASS,Count of previous_bookings_not_canceled < 0
+negative_booking_changes,booking_changes,0,PASS,Count of booking_changes < 0
+negative_days_in_waiting_list,days_in_waiting_list,0,PASS,Count of days_in_waiting_list < 0
+negative_required_car_parking_spaces,required_car_parking_spaces,0,PASS,Count of required_car_parking_spaces < 0
+negative_total_of_special_requests,total_of_special_requests,0,PASS,Count of total_of_special_requests < 0
+negative_adr,adr,1,FAIL,Count of adr < 0
+extreme_adr_over_1000,adr,1,WARN,Count of adr > 1000 (unusual outlier)
+zero_guest_bookings,"adults,children,babies",180,WARN,Bookings with 0 total guests
+zero_night_stays,"stays_in_weekend_nights,stays_in_week_nights",715,WARN,Bookings with 0 total nights
+invalid_is_canceled,is_canceled,0,PASS,"Values outside {0, 1}"
+invalid_arrival_date_month,arrival_date_month,0,PASS,Month names outside January-December
